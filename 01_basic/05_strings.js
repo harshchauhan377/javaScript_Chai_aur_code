@@ -71,3 +71,5 @@ console.log(url.includes('harsh'))
 
 // split :- split on the basis of spaces and other things
 console.log(url.split("/"));
+
+
